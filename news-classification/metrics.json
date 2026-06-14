@@ -1,0 +1,33 @@
+{
+  "best_model": "Logistic Regression",
+  "results": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.9583,
+      "Precision": 0.9585,
+      "Recall": 0.9583,
+      "F1-score": 0.9583
+    },
+    {
+      "Model": "Multinomial Naive Bayes",
+      "Accuracy": 0.9517,
+      "Precision": 0.952,
+      "Recall": 0.9517,
+      "F1-score": 0.9516
+    },
+    {
+      "Model": "Linear SVM",
+      "Accuracy": 0.95,
+      "Precision": 0.9503,
+      "Recall": 0.95,
+      "F1-score": 0.9499
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.9317,
+      "Precision": 0.9321,
+      "Recall": 0.9317,
+      "F1-score": 0.9317
+    }
+  ]
+}
